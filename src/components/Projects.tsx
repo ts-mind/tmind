@@ -37,7 +37,7 @@ export default function Projects() {
             <p className={styles.cardDesc}>
               Bringing back historical personas. TResurrect acts as our interface for historical preservation, currently running the HahLLM v0.05 model—a customized Humayun Ahmed persona. Hosted at TService, allowing users to interact with legends.
             </p>
-            <a href="#" className={styles.cardLink}>
+            <a href="https://resurrect.tservice.tech/" target="_blank" rel="noopener noreferrer" className={styles.cardLink}>
               Explore TResurrect &rarr;
             </a>
           </div>
