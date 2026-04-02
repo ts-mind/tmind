@@ -1,0 +1,63 @@
+.publications {
+  position: relative;
+  z-index: 10;
+  background: radial-gradient(circle at right center, rgba(236, 72, 153, 0.05) 0%, transparent 50%);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.pubCard {
+  position: relative;
+  overflow: hidden;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: rgba(14, 165, 233, 0.15);
+  color: var(--secondary);
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.authors {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.abstract {
+  color: #d1d5db;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.doi {
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: var(--accent);
+  transition: opacity 0.2s;
+}
+
+.doi:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
